@@ -35,6 +35,12 @@
     * [Fuse](write-ups/htb/medium/fuse.md)
   * [🔴 Hard](write-ups/htb/hard.md)
   * [🟣 Insane](write-ups/htb/insane.md)
+* [OffSec](write-ups/offsec/README.md)
+  * [Proving Grounds](write-ups/offsec/proving-grounds/README.md)
+    * [Codo](write-ups/offsec/proving-grounds/codo.md)
+    * [Compromised](write-ups/offsec/proving-grounds/compromised.md)
+    * [Hub](write-ups/offsec/proving-grounds/hub.md)
+    * [Sumo](write-ups/offsec/proving-grounds/sumo.md)
 
 ## Notes
 
