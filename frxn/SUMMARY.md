@@ -31,6 +31,7 @@
     * [Ambassador](write-ups/htb/medium/ambassador.md)
     * [Cache](write-ups/htb/medium/cache.md)
     * [Cascade](write-ups/htb/medium/cascade.md)
+    * [Certified](write-ups/htb/medium/certified.md)
     * [Escape](write-ups/htb/medium/escape.md)
     * [Fuse](write-ups/htb/medium/fuse.md)
   * [🔴 Hard](write-ups/htb/hard.md)
