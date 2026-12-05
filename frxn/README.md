@@ -1,4 +1,9 @@
 ---
+keywords:
+  - hackthebox
+  - training labs
+  - pwn
+  - labs
 icon: cube
 ---
 
