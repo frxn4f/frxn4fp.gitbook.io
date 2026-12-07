@@ -45,6 +45,7 @@
     * [Codo](write-ups/offsec/proving-grounds/codo.md)
     * [Compromised](write-ups/offsec/proving-grounds/compromised.md)
     * [Hub](write-ups/offsec/proving-grounds/hub.md)
+    * [SugarVale](write-ups/offsec/proving-grounds/sugarvale.md)
     * [Sumo](write-ups/offsec/proving-grounds/sumo.md)
 
 ## Notes
