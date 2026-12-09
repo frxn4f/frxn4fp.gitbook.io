@@ -43,6 +43,7 @@
     * [OSCP](write-ups/offsec/challenge-labs/oscp/README.md)
       * [\[1\] Medtech](write-ups/offsec/challenge-labs/oscp/1-medtech.md)
   * [Proving Grounds](write-ups/offsec/proving-grounds/README.md)
+    * [Access](write-ups/offsec/proving-grounds/access.md)
     * [Codo](write-ups/offsec/proving-grounds/codo.md)
     * [Compromised](write-ups/offsec/proving-grounds/compromised.md)
     * [Hub](write-ups/offsec/proving-grounds/hub.md)
