@@ -19,7 +19,7 @@ icon: cube
 [easy](write-ups/htb/easy/)
 {% endcontent-ref %}
 
-**Total: 22 máquinas (Retiradas)**
+**Total: 22 máquinas**
 
 ***
 
@@ -29,7 +29,7 @@ icon: cube
 [medium](write-ups/htb/medium/)
 {% endcontent-ref %}
 
-**Total: 8 máquinas (Retiradas)**
+**Total: 9 máquinas**
 
 ***
 

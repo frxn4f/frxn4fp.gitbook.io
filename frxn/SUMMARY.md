@@ -34,6 +34,7 @@
     * [Certified](write-ups/htb/medium/certified.md)
     * [Escape](write-ups/htb/medium/escape.md)
     * [Fuse](write-ups/htb/medium/fuse.md)
+    * [Intelligence](write-ups/htb/medium/intelligence.md)
     * [Unrested](write-ups/htb/medium/unrested.md)
   * [🔴 Hard](write-ups/htb/hard.md)
   * [🟣 Insane](write-ups/htb/insane.md)
