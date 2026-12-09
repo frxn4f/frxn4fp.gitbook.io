@@ -1,6 +1,6 @@
 # Table of contents
 
-## Writeups <a href="#write-ups" id="write-ups"></a>
+## <i class="fa-readme">:readme:</i> Writeups <a href="#write-ups" id="write-ups"></a>
 
 * [HackTheBox](README.md)
   * [🟢 Easy](write-ups/htb/easy/README.md)
@@ -46,10 +46,11 @@
     * [Codo](write-ups/offsec/proving-grounds/codo.md)
     * [Compromised](write-ups/offsec/proving-grounds/compromised.md)
     * [Hub](write-ups/offsec/proving-grounds/hub.md)
+    * [Kevin](write-ups/offsec/proving-grounds/kevin.md)
     * [SugarVale](write-ups/offsec/proving-grounds/sugarvale.md)
     * [Sumo](write-ups/offsec/proving-grounds/sumo.md)
 
-## Notes
+## <i class="fa-obsidian">:obsidian:</i> Notes
 
 * [Privilege Escalation](notes/privilege-escalation/README.md)
   * [Windows](notes/privilege-escalation/windows/README.md)
