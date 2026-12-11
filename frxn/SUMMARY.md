@@ -38,6 +38,7 @@
     * [Unrested](write-ups/htb/medium/unrested.md)
   * [🔴 Hard](write-ups/htb/hard/README.md)
     * [Flight](write-ups/htb/hard/flight.md)
+    * [Blackfield](write-ups/htb/hard/blackfield.md)
   * [🟣 Insane](write-ups/htb/insane.md)
 * [OffSec](write-ups/offsec/README.md)
   * [Challenge Labs](write-ups/offsec/challenge-labs/README.md)
