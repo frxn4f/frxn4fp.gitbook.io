@@ -13,40 +13,5 @@ icon: cube
 
 {% embed url="https://profile.hackthebox.com/profile/01a1538b-afe2-717f-a8c5-d51eb1d24f8f" %}
 
-## Easy
+<table><thead><tr><th data-type="content-ref">Dificultad</th><th>Máquinas totales</th></tr></thead><tbody><tr><td><a href="write-ups/htb/easy/">easy</a></td><td>22</td></tr><tr><td><a href="write-ups/htb/medium/">medium</a></td><td>9</td></tr><tr><td><a href="write-ups/htb/hard/">hard</a></td><td>1</td></tr><tr><td><a href="write-ups/htb/insane.md">insane.md</a></td><td>0</td></tr></tbody></table>
 
-{% content-ref url="write-ups/htb/easy/" %}
-[easy](write-ups/htb/easy/)
-{% endcontent-ref %}
-
-**Total: 22 máquinas**
-
-***
-
-## Medium
-
-{% content-ref url="write-ups/htb/medium/" %}
-[medium](write-ups/htb/medium/)
-{% endcontent-ref %}
-
-**Total: 9 máquinas**
-
-***
-
-## Hard
-
-{% content-ref url="write-ups/htb/hard.md" %}
-[hard.md](write-ups/htb/hard.md)
-{% endcontent-ref %}
-
-**Total: 0 máquinas**
-
-***
-
-## Insane
-
-{% content-ref url="write-ups/htb/insane.md" %}
-[insane.md](write-ups/htb/insane.md)
-{% endcontent-ref %}
-
-**Total: 0 máquinas**
