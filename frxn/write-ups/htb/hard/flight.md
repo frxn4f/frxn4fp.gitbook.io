@@ -13,7 +13,7 @@ icon: windows
 | **Nombre**            | Flight      |
 | **Sistema Operativo** | Windows     |
 | **Plataforma**        | HackTheBox  |
-| **Fecha**             | 10/12/2026  |
+| **Fecha**             | 11/12/2026  |
 | **IP Objetivo**       | 10.129.1.44 |
 
 #### Executive Summary
