@@ -35,6 +35,7 @@
     * [Escape](write-ups/htb/medium/escape.md)
     * [Fuse](write-ups/htb/medium/fuse.md)
     * [Intelligence](write-ups/htb/medium/intelligence.md)
+    * [Puppy](write-ups/htb/medium/puppy.md)
     * [Unrested](write-ups/htb/medium/unrested.md)
   * [🔴 Hard](write-ups/htb/hard/README.md)
     * [Flight](write-ups/htb/hard/flight.md)
