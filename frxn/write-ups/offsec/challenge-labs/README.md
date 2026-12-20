@@ -1,5 +1,5 @@
 ---
-icon: user-secret
+icon: link
 ---
 
 # Challenge Labs

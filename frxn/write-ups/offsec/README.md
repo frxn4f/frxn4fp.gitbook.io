@@ -1,5 +1,5 @@
 ---
-icon: dragon
+icon: user-secret
 ---
 
 # OffSec
