@@ -1,8 +1,4 @@
 ---
-description: >-
-  Aviso: este post no es un writeup. No describe la resolución del laboratorio
-  ni incluye pasos, comandos ni datos concretos del mismo. Es una experiencia
-  personal, a nivel general, sobre el proceso
 keywords:
   - challenge labs
   - medtech
@@ -13,10 +9,13 @@ keywords:
   - review
   - offsec
   - offensive security
-icon: puzzle
+description: >-
+  Aviso: este post no es un writeup. No describe la resolución del laboratorio
+  ni incluye pasos, comandos ni datos concretos del mismo. Es una experiencia
+  personal, a nivel general, sobre el proceso
 ---
 
-# \[1] Medtech
+# (1) Medtech
 
 #### Qué es MedTech
 
