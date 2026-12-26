@@ -19,6 +19,7 @@
     * [Granny](write-ups/htb/easy/granny.md)
     * [Headless](write-ups/htb/easy/headless.md)
     * [Heist](write-ups/htb/easy/heist.md)
+    * [Jerry](write-ups/htb/easy/jerry.md)
     * [Late](write-ups/htb/easy/late.md)
     * [Legacy](write-ups/htb/easy/legacy.md)
     * [Mailing](write-ups/htb/easy/mailing.md)
